@@ -1,0 +1,6 @@
+drone_commander:
+  ros__parameters:
+    max_altitude_speed: 1.5
+    min_altitude_speed: -1.0
+    safety_timeout: 5.0
+    unit_system: "metric"
