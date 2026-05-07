@@ -1,0 +1,3 @@
+float32 battery_percentage
+float32 altitude
+string current_state
